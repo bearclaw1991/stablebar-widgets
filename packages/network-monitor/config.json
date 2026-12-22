@@ -40,12 +40,32 @@
               "field": "interface"
             },
             {
-              "type": "field",
-              "field": "downloadRate"
+              "type": "row",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Download"
+                },
+                {
+                  "type": "field",
+                  "field": "downloadRate",
+                  "alignment": "trailing"
+                }
+              ]
             },
             {
-              "type": "field",
-              "field": "uploadRate"
+              "type": "row",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Upload"
+                },
+                {
+                  "type": "field",
+                  "field": "uploadRate",
+                  "alignment": "trailing"
+                }
+              ]
             }
           ],
           "style": {

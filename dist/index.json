@@ -37,14 +37,14 @@
       "version" : "1.0.0"
     },
     {
-      "archive" : "network-monitor-1.0.0.tar.gz",
+      "archive" : "network-monitor-1.0.1.tar.gz",
       "description" : "Wi-Fi and Ethernet throughput.",
       "id" : "network-monitor",
       "kind" : "widgets",
       "minimumVersion" : "0.23.0",
       "name" : "Network Monitor",
-      "sha256" : "9c04cbefac0a12e2112cfdade902dcfa57e2a84c157635d074bc89b41a664cae",
-      "version" : "1.0.0"
+      "sha256" : "1ff55886a406cf2e0f6ef72c7aaeff7dbf9f5f9c00d6aa8603de25de0576a006",
+      "version" : "1.0.1"
     },
     {
       "archive" : "now-playing-plus-1.0.0.tar.gz",

@@ -1,5 +1,7 @@
 # StableBar widgets
 
+[Store index](https://raw.githubusercontent.com/bearclaw1991/stablebar-widgets/main/dist/index.json) · [Add to StableBar](stablebar://add-source?name=StableBar%20Widgets&id=bearclaw-widgets&url=https%3A%2F%2Fraw.githubusercontent.com%2Fbearclaw1991%2Fstablebar-widgets%2Fmain%2Fdist%2Findex.json)
+
 Eight packages for [StableBar](https://github.com/stablebox/StableBar) 0.23.0 on macOS.
 The Store index is [dist/index.json](dist/index.json). Use the raw HTTPS URL for that file on the main branch in Settings → Store → Sources. Review commands before adding a widget. To try one locally, choose **Open a folder** and select its directory under packages.
 
