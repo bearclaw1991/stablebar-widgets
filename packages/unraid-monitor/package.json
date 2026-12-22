@@ -1,0 +1,22 @@
+{
+  "id": "unraid-monitor",
+  "name": "Unraid Monitor",
+  "description": "Array state and disk health from the Unraid GraphQL API.",
+  "version": "1.0.0",
+  "entry": "config.json",
+  "minimumVersion": "0.23.0",
+  "requires": [
+    "python3"
+  ],
+  "settings": {
+    "server": {
+      "type": "string",
+      "title": "Server base URL (HTTPS)",
+      "default": ""
+    },
+    "token": {
+      "type": "secret",
+      "title": "API token"
+    }
+  }
+}

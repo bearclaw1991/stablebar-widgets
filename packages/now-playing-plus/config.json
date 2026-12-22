@@ -1,0 +1,104 @@
+{
+  "widgets": [
+    {
+      "id": "now-playing-plus",
+      "position": "right",
+      "type": "nowPlaying",
+      "layout": {
+        "type": "row",
+        "children": [
+          {
+            "type": "image",
+            "source": "artwork",
+            "style": {
+              "width": 20,
+              "height": 20,
+              "cornerRadius": 4
+            }
+          },
+          {
+            "type": "field",
+            "field": "line",
+            "style": {
+              "maxWidth": 205
+            }
+          }
+        ],
+        "style": {
+          "spacing": 8
+        }
+      },
+      "popup": {
+        "dismissOnAction": false,
+        "style": {
+          "width": 260
+        },
+        "layout": {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "source": "artwork",
+              "style": {
+                "width": 210,
+                "height": 210,
+                "cornerRadius": 10
+              }
+            },
+            {
+              "type": "field",
+              "field": "title"
+            },
+            {
+              "type": "field",
+              "field": "artist"
+            },
+            {
+              "type": "progress",
+              "source": "progress",
+              "height": 4
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "symbol",
+                  "nowPlayingCommand": "previousTrack",
+                  "style": {
+                    "width": 32,
+                    "height": 28
+                  },
+                  "name": "backward.fill"
+                },
+                {
+                  "type": "symbol",
+                  "nowPlayingCommand": "togglePlayPause",
+                  "style": {
+                    "width": 32,
+                    "height": 28
+                  },
+                  "source": "control"
+                },
+                {
+                  "type": "symbol",
+                  "nowPlayingCommand": "nextTrack",
+                  "style": {
+                    "width": 32,
+                    "height": 28
+                  },
+                  "name": "forward.fill"
+                }
+              ],
+              "style": {
+                "spacing": 8
+              }
+            }
+          ],
+          "style": {
+            "spacing": 8
+          }
+        }
+      }
+    }
+  ]
+}

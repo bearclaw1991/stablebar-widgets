@@ -1,0 +1,9 @@
+{
+  "id": "now-playing-plus",
+  "name": "Now Playing Plus",
+  "description": "Artwork, artist and transport controls for macOS Now Playing.",
+  "version": "1.0.0",
+  "entry": "config.json",
+  "minimumVersion": "0.23.0",
+  "kind": "widgets"
+}

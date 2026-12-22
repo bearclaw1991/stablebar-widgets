@@ -1,0 +1,9 @@
+{
+  "id": "network-monitor",
+  "name": "Network Monitor",
+  "description": "Wi-Fi and Ethernet throughput.",
+  "version": "1.0.0",
+  "entry": "config.json",
+  "minimumVersion": "0.23.0",
+  "kind": "widgets"
+}

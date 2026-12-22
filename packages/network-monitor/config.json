@@ -1,0 +1,58 @@
+{
+  "widgets": [
+    {
+      "id": "network-monitor",
+      "position": "right",
+      "type": "network",
+      "layout": {
+        "type": "row",
+        "children": [
+          {
+            "type": "symbol",
+            "name": "arrow.down"
+          },
+          {
+            "type": "field",
+            "field": "downloadRate"
+          },
+          {
+            "type": "symbol",
+            "name": "arrow.up"
+          },
+          {
+            "type": "field",
+            "field": "uploadRate"
+          }
+        ],
+        "style": {
+          "spacing": 8
+        }
+      },
+      "popup": {
+        "style": {
+          "width": 220
+        },
+        "layout": {
+          "type": "column",
+          "children": [
+            {
+              "type": "field",
+              "field": "interface"
+            },
+            {
+              "type": "field",
+              "field": "downloadRate"
+            },
+            {
+              "type": "field",
+              "field": "uploadRate"
+            }
+          ],
+          "style": {
+            "spacing": 8
+          }
+        }
+      }
+    }
+  ]
+}

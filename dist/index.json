@@ -1,0 +1,78 @@
+{
+  "packages" : [
+    {
+      "archive" : "clipboard-history-1.0.0.tar.gz",
+      "description" : "Last ten eligible text copies in memory for five minutes. Click a numbered row to restore.",
+      "id" : "clipboard-history",
+      "minimumVersion" : "0.23.0",
+      "name" : "Clipboard History",
+      "sha256" : "0873addd5724f0f84f3f9d67e5d6d8c0abc4ced619515cbcc6cf497bac0df44c",
+      "version" : "1.0.0"
+    },
+    {
+      "archive" : "docker-monitor-1.0.0.tar.gz",
+      "description" : "Container states via Unraid or local Docker CLI.",
+      "id" : "docker-monitor",
+      "minimumVersion" : "0.23.0",
+      "name" : "Docker Monitor",
+      "sha256" : "5a416e0d953f91cf9645c312b8bd902a763364b61f76f651df48f6037aadde4c",
+      "version" : "1.0.0"
+    },
+    {
+      "archive" : "home-assistant-1.0.0.tar.gz",
+      "description" : "Entity states and light, fan or switch toggles.",
+      "id" : "home-assistant",
+      "minimumVersion" : "0.23.0",
+      "name" : "Home Assistant",
+      "sha256" : "e446b7c7cb87872da55ec687622a0dbdeb2aef4560c03b6416042768d5c077b5",
+      "version" : "1.0.0"
+    },
+    {
+      "archive" : "live-lyrics-1.0.0.tar.gz",
+      "description" : "Synced lines and a nearby verse from LRCLIB. Sends playing title and artist to lrclib.net.",
+      "id" : "live-lyrics",
+      "minimumVersion" : "0.23.0",
+      "name" : "Live Lyrics",
+      "sha256" : "68046c2acb4b05c2edea88deb04cf16d00b061a0fd920af5c42e86161b12374d",
+      "version" : "1.0.0"
+    },
+    {
+      "archive" : "network-monitor-1.0.0.tar.gz",
+      "description" : "Wi-Fi and Ethernet throughput.",
+      "id" : "network-monitor",
+      "kind" : "widgets",
+      "minimumVersion" : "0.23.0",
+      "name" : "Network Monitor",
+      "sha256" : "9c04cbefac0a12e2112cfdade902dcfa57e2a84c157635d074bc89b41a664cae",
+      "version" : "1.0.0"
+    },
+    {
+      "archive" : "now-playing-plus-1.0.0.tar.gz",
+      "description" : "Artwork, artist and transport controls for macOS Now Playing.",
+      "id" : "now-playing-plus",
+      "kind" : "widgets",
+      "minimumVersion" : "0.23.0",
+      "name" : "Now Playing Plus",
+      "sha256" : "9c3f831122b258d4f8370a7de4a588c20adc9d9cc3ffe2fb4bc769777e337cd2",
+      "version" : "1.0.0"
+    },
+    {
+      "archive" : "tailscale-peers-1.0.0.tar.gz",
+      "description" : "Connection, local address and online peers.",
+      "id" : "tailscale-peers",
+      "minimumVersion" : "0.23.0",
+      "name" : "Tailscale",
+      "sha256" : "03c7a27c10517ca21948c6be076737eafdef0e2e3b7eeab00353d6098a6a1e81",
+      "version" : "1.0.0"
+    },
+    {
+      "archive" : "unraid-monitor-1.0.0.tar.gz",
+      "description" : "Array state and disk health from the Unraid GraphQL API.",
+      "id" : "unraid-monitor",
+      "minimumVersion" : "0.23.0",
+      "name" : "Unraid Monitor",
+      "sha256" : "b1845bf23c30a6ea9ebd1620bf427f0d40d596e11bc609aa3ede0e138a647337",
+      "version" : "1.0.0"
+    }
+  ]
+}

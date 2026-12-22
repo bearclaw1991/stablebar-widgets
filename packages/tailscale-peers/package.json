@@ -1,0 +1,11 @@
+{
+  "id": "tailscale-peers",
+  "name": "Tailscale",
+  "description": "Connection, local address and online peers.",
+  "version": "1.0.0",
+  "entry": "config.json",
+  "minimumVersion": "0.23.0",
+  "requires": [
+    "python3"
+  ]
+}

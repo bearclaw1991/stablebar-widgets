@@ -1,0 +1,31 @@
+{
+  "id": "docker-monitor",
+  "name": "Docker Monitor",
+  "description": "Container states via Unraid or local Docker CLI.",
+  "version": "1.0.0",
+  "entry": "config.json",
+  "minimumVersion": "0.23.0",
+  "requires": [
+    "python3"
+  ],
+  "settings": {
+    "server": {
+      "type": "string",
+      "title": "Server base URL (HTTPS)",
+      "default": ""
+    },
+    "token": {
+      "type": "secret",
+      "title": "API token"
+    },
+    "mode": {
+      "type": "string",
+      "title": "Backend",
+      "default": "Unraid",
+      "choices": [
+        "Unraid",
+        "Local"
+      ]
+    }
+  }
+}

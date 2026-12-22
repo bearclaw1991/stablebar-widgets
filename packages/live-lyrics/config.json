@@ -1,0 +1,4 @@
+{
+  "providers":{"lyricStream":{"type":"stream","command":"exec /usr/bin/python3 -I -B \"$PACKAGE_DIR/lyrics.py\"","whenVisible":true}},
+  "widgets":[{"id":"live-lyrics","type":"provider","provider":"lyricStream","position":"left","style":{"maxWidth":300}}]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "home-assistant",
+  "name": "Home Assistant",
+  "description": "Entity states and light, fan or switch toggles.",
+  "version": "1.0.0",
+  "entry": "config.json",
+  "minimumVersion": "0.23.0",
+  "requires": [
+    "python3"
+  ],
+  "settings": {
+    "server": {
+      "type": "string",
+      "title": "Server base URL (HTTPS)",
+      "default": ""
+    },
+    "token": {
+      "type": "secret",
+      "title": "API token"
+    },
+    "entities": {
+      "type": "string",
+      "title": "Comma-separated entity IDs",
+      "default": ""
+    }
+  }
+}

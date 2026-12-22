@@ -1,0 +1,16 @@
+{
+  "widgets": [
+    {
+      "id": "clipboard-history",
+      "position": "right",
+      "type": "provider",
+      "provider": "privateClips"
+    }
+  ],
+  "providers": {
+    "privateClips": {
+      "type": "stream",
+      "command": "exec /usr/bin/osascript -l JavaScript \"$PACKAGE_DIR/history.js\""
+    }
+  }
+}

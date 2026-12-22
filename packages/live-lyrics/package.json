@@ -1,0 +1,6 @@
+{
+  "id":"live-lyrics","name":"Live Lyrics","version":"1.0.0",
+  "entry":"config.json","minimumVersion":"0.23.0","requires":["python3"],
+  "description":"Synced lines and a nearby verse from LRCLIB. Sends playing title and artist to lrclib.net.",
+  "hosts":["lrclib.net"]
+}

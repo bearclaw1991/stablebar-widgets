@@ -1,0 +1,16 @@
+{
+  "widgets": [
+    {
+      "id": "unraid-monitor",
+      "position": "right",
+      "type": "script",
+      "command": "exec /usr/bin/python3 -I -B \"$PACKAGE_DIR/status.py\"",
+      "interval": 60,
+      "timeout": 12,
+      "environment": {
+        "SERVER": "@setting.server",
+        "TOKEN": "@setting.token"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "widgets": [
+    {
+      "id": "tailscale-peers",
+      "position": "right",
+      "type": "script",
+      "command": "exec /usr/bin/python3 -I -B \"$PACKAGE_DIR/status.py\"",
+      "interval": 20,
+      "timeout": 12
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "clipboard-history",
+  "name": "Clipboard History",
+  "description": "Last ten eligible text copies in memory for five minutes. Click a numbered row to restore.",
+  "version": "1.0.0",
+  "entry": "config.json",
+  "minimumVersion": "0.23.0"
+}

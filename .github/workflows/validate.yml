@@ -1,0 +1,28 @@
+name: Validate widgets
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: stablebox/StableBar
+          ref: a0593c40aede8ecbcb6dc356915588fe5cf23fb1
+          path: upstream
+          persist-credentials: false
+      - run: python3 -m pip install jsonschema==4.25.1
+      - run: python3 -B validate.py upstream
+      - run: python3 -B -m unittest discover tests
+      - run: node --check packages/clipboard-history/history.js
+  clipboard:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: /usr/bin/python3 tests/clipboard.py
